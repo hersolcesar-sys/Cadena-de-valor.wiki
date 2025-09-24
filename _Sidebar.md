@@ -3,7 +3,7 @@
 - **Actividades**
   - [Objetivos](objetivo.md)
   - [Interacción](Interacción.md)
-  - [Design & Transition](Actividad-Design-Transition.md)
+  - [Innovar](Innovar.md)
   - [Obtain & Build](Actividad-Obtain-Build.md)
   - [Deliver & Support](Actividad-Deliver-Support.md)
   - [Improve](Actividad-Improve.md)
