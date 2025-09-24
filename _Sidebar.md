@@ -4,7 +4,7 @@
   - [Objetivos](objetivo.md)
   - [Interacción](Interacción.md)
   - [Innovar](Innovar.md)
-  - [Obtain & Build](Actividad-Obtain-Build.md)
+  - [Obtener y construir](Obtener y construir.md)
   - [Deliver & Support](Actividad-Deliver-Support.md)
   - [Improve](Actividad-Improve.md)
 - [Factores asociados](Factores-asociados.md)
