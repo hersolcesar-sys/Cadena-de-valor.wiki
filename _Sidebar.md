@@ -1,7 +1,7 @@
 - [Inicio](Inicio.md)
 - [¿Qué es la cadena de valor?](Que-es-la-cadena-de-valor.md)
 - **Actividades**
-  - [Plan](Actividad-Plan.md)
+  - [Objetivos](Actividad-Plan.md)
   - [Engage](Actividad-Engage.md)
   - [Design & Transition](Actividad-Design-Transition.md)
   - [Obtain & Build](Actividad-Obtain-Build.md)
