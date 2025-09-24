@@ -6,7 +6,7 @@
   - [Innovar](Innovar.md)
   - [Recursos](Recursos.md)
   - [Entregas](Entregas.md)
-  - [Improve](Actividad-Improve.md)
+  - [Actualización](Actualización.md)
 - [Factores asociados](Factores-asociados.md)
 - [KPIs y métricas](KPIs-y-metricas.md)
 - [Ejemplo de Value Stream](Mapa-de-Value-Stream.md)
