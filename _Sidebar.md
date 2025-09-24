@@ -11,4 +11,5 @@
 - [KPIs y métricas](KPIs-y-metricas.md)
 - [Ejemplos flujos de valor](Ejemplos-flujo-de-valor.md)
 - [Bibliografía](Bibliografia.md)
+- [Conclusiones](Conclusioness.md)
 
