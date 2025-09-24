@@ -1,5 +1,5 @@
 - [Inicio](Inicio.md)
-- [¿Qué es la cadena de valor?](Que-es-la-cadena-de-valor.md)
+- [¿Que-es-la-cadena-de-valor.md?](Que-es-la-cadena-de-valor.md)
 - **Actividades**
   - [Objetivos](objetivo.md)
   - [Interacción](Interacción.md)
