@@ -5,7 +5,7 @@
   - [Interacción](Interacción.md)
   - [Innovar](Innovar.md)
   - [Recursos](Recursos.md)
-  - [Deliver & Support](Actividad-Deliver-Support.md)
+  - [Entregas](Entregas.md)
   - [Improve](Actividad-Improve.md)
 - [Factores asociados](Factores-asociados.md)
 - [KPIs y métricas](KPIs-y-metricas.md)
