@@ -9,6 +9,6 @@
   - [Actualización](Actualización.md)
 - [Factores asociados](Factores-asociados.md)
 - [KPIs y métricas](KPIs-y-metricas.md)
-- [Ejemplos de flujo de valor](Ejemplos de flujo de valor.md)
+- [Ejemplos de flujo de valor] (Ejemplos de flujo de valor.md)
 - [Bibliografía](Bibliografia.md)
 
