@@ -1,1 +1,14 @@
-[_sidebar.md](https://github.com/user-attachments/files/22504201/_sidebar.md)
+- [Inicio](Inicio.md)
+- [¿Qué es la cadena de valor?](Que-es-la-cadena-de-valor.md)
+- **Actividades**
+  - [Plan](Actividad-Plan.md)
+  - [Engage](Actividad-Engage.md)
+  - [Design & Transition](Actividad-Design-Transition.md)
+  - [Obtain & Build](Actividad-Obtain-Build.md)
+  - [Deliver & Support](Actividad-Deliver-Support.md)
+  - [Improve](Actividad-Improve.md)
+- [Factores asociados](Factores-asociados.md)
+- [KPIs y métricas](KPIs-y-metricas.md)
+- [Ejemplo de Value Stream](Mapa-de-Value-Stream.md)
+- [Bibliografía](Bibliografia.md)
+
