@@ -7,7 +7,7 @@
   - [Recursos](Recursos.md)
   - [Entregas](Entregas.md)
   - [Actualización](Actualización.md)
-- [Factores asociados](Factores asociados.md)
+- [Factores asociados](Factores-asociados.md)
 - [KPIs y métricas](KPIs-y-metricas.md)
 - [Ejemplos flujos de valor](Ejemplos-flujo-de-valor.md)
 - [Bibliografía](Bibliografia.md)
